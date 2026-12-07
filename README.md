@@ -1,20 +1,40 @@
-<h1 align="center">Hello there, I'm Ilya Ignatov 👋</h1>
-<h3 align="center">I'm frontend developer. Used to work as a fullstack developer</h3>
-<img align="right" alt="coding" width="400" src="https://c.tenor.com/2uyENRmiUt0AAAAC/coding.gif">
-
-- 📩 How to reach me: **ilignatow@gmail.com / Telegram https://t.me/liquid_98**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://t.me/liquid_98" target="_blank"><img align="center" src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Telegram_2019_Logo.svg/800px-Telegram_2019_Logo.svg.png" alt="@liquid_98" height="40" width="40" /></a>
-<a href="https://instagram.com/liquid_16" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="@liquid_16" height="40" width="40" /></a>
+<h1 align="center">Ilya Ignatov</h1>
+<p align="center"><strong>Senior Software Engineer · React / TypeScript · Full-stack & production AI</strong></p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/ignatov-ilya">LinkedIn</a> ·
+  <a href="mailto:ilignatow@gmail.com">Email</a> ·
+  <a href="https://t.me/liquid_98">Telegram</a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a><a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://webpack.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/d00d0969292a6569d45b06d3f350f463a0107b0d/icons/webpack/webpack-original-wordmark.svg" alt="webpack" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a><a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a><a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/></a><a href="https://jestjs.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg" alt="jest" width="40" height="40"/> </a><a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a></p>
-<br/>
-- <b>Frontend<b/>: JavaScript, TypeScript, React, Hooks API, Redux, HTML5, CSS3 <br/>
-- <b>Backend<b/>: Node.js, Express, Sessions, WebSockets <br/>
-- <b>Data base<b/>: PostgreSQL, Sequelize ORM <br/>
-- <b>Tests<b/>: Jest <br/>
-<br/>
+I build web products from problem discovery to production. With 6+ years of experience, I've worked across frontend architecture, full-stack features and AI workflows, including products serving millions of users. My current focus is turning LLM capabilities into useful, reliable product features.
+
+### Selected work
+
+**AI-assisted accounting workflows · SymmetRE**  
+Built and launched an AI agent that maps clients' accounting categories. It supports automatic matching as well as review, correction and approval through an AI assistant. The team uses it in production, and the overall mapping workflow takes **more than 70% less time**. I also introduced eval-driven development to improve the accuracy of AI responses and matching.
+
+**AI features from discovery to release · SymmetRE**  
+Took an AI budget review feature from scoping with Customer Success through backend and React UI to production. Built configurable AI widgets that generate financial summaries in dashboards, reducing manual reporting work by **60%**.
+
+**Next.js migration at scale · Frontegg**  
+Migrated a project serving **7M+ users** to Next.js. Reported results included **35% faster page loads**, **12.1% higher engagement** and **10.4% higher conversion**. I also contributed to architectural decisions that removed reliance on third-party cookies in SSO for a platform with **15M+ monthly users**.
+
+**Real-time product experiences · Avrioc Technologies**  
+Built dashboards, interactive interfaces and a Socket.IO chat. The chat reduced communication time by **19.2%** in the reported product metrics.
+
+### How I work
+
+- Own features across the stack: clarify the problem, shape the workflow, build the UI and backend, and ship to production.
+- Build maintainable React/TypeScript systems. At SymmetRE, I led a move to Feature-Sliced Design in a monorepo.
+- Improve the team's development workflow. I set up shared Claude Code rules, skills and hooks, and use evals to check AI behavior.
+
+### Tech I work with
+
+**Frontend:** TypeScript, React, Next.js, Redux Toolkit, RTK Query, Tailwind CSS  
+**Backend & data:** Node.js, Express, REST APIs, PostgreSQL, Socket.IO  
+**AI:** LLM APIs, AI agents, MCP, eval-driven development  
+**Quality & tooling:** Playwright, Vitest, Jest, React Testing Library, Turborepo, Docker
+
+---
+
+Interested in building products where thoughtful UX, solid engineering and AI meet? [Let's connect on LinkedIn](https://www.linkedin.com/in/ignatov-ilya) or [send me an email](mailto:ilignatow@gmail.com).
