@@ -17,6 +17,8 @@ I build web products from problem discovery to production. With 6+ years of expe
 **AI-assisted accounting workflows · SymmetRE**  
 Built and launched an AI agent that maps clients' accounting categories. It supports automatic matching as well as review, correction and approval through an AI assistant. The team uses it in production, and the overall mapping workflow takes **more than 70% less time**. I also introduced eval-driven development to improve the accuracy of AI responses and matching.
 
+<p align="center"><img src="./assets/ai-workflow.svg" alt="Accounting data flows through an AI mapping agent, with automatic matching or human review and correction" width="100%"></p>
+
 **AI features from discovery to release · SymmetRE**  
 Took an AI budget review feature from scoping with Customer Success through backend and React UI to production. Built configurable AI widgets that generate financial summaries in dashboards, reducing manual reporting work by **60%**.
 
@@ -31,6 +33,8 @@ Built dashboards, interactive interfaces and a Socket.IO chat. The chat reduced 
 - Own features across the stack: clarify the problem, shape the workflow, build the UI and backend, and ship to production.
 - Build maintainable React/TypeScript systems. At SymmetRE, I led a move to Feature-Sliced Design in a monorepo.
 - Improve the team's development workflow. I set up shared Claude Code rules, skills and hooks, and use evals to check AI behavior.
+
+<p align="center"><img src="./assets/engineering.svg" alt="Engineering focus: React and TypeScript interfaces, Node.js and PostgreSQL systems, production AI features" width="100%"></p>
 
 ### Tech I work with
 

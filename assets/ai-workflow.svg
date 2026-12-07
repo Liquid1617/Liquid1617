@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="226" viewBox="0 0 1200 226" role="img" aria-labelledby="title desc">
+  <title id="title">AI mapping workflow</title>
+  <desc id="desc">Accounting data goes to an AI mapping agent. Matches can be applied automatically or reviewed and corrected before categories are mapped.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0c1529"/>
+      <stop offset="1" stop-color="#142d3b"/>
+    </linearGradient>
+    <clipPath id="clip"><rect width="1200" height="226" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)" font-family="Arial, Helvetica, sans-serif">
+    <rect width="1200" height="226" fill="url(#bg)"/>
+    <rect x="1" y="1" width="1198" height="224" rx="19" fill="none" stroke="#345067"/>
+    <text x="28" y="35" fill="#9db9cc" font-size="13" font-weight="700" letter-spacing="2">AI MAPPING WORKFLOW</text>
+
+    <path d="M270 126h49m254 0h39m205 0h43" fill="none" stroke="#66bfdc" stroke-width="3" stroke-linecap="round"/>
+    <g fill="#66bfdc"><path d="m319 121 9 5-9 5z"/><path d="m612 121 9 5-9 5z"/><path d="m860 121 9 5-9 5z"/></g>
+
+    <rect x="28" y="69" width="234" height="114" rx="15" fill="#15263b" stroke="#335369"/>
+    <rect x="329" y="69" width="236" height="114" rx="15" fill="#15263b" stroke="#337782"/>
+    <rect x="622" y="69" width="187" height="114" rx="15" fill="#15263b" stroke="#46739b"/>
+    <rect x="870" y="69" width="235" height="114" rx="15" fill="#15263b" stroke="#68629e"/>
+
+    <g fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <g stroke="#5cddc8"><rect x="48" y="91" width="32" height="35" rx="4"/><path d="M55 101h18M55 109h18M55 117h12"/></g>
+      <g stroke="#61d9d0"><circle cx="367" cy="108" r="15"/><circle cx="367" cy="108" r="4"/><path d="M367 86v7m0 30v7m-22-22h7m30 0h7"/></g>
+      <g stroke="#77c2ff"><path d="m645 106 8 8 14-17"/><circle cx="655" cy="108" r="18"/></g>
+      <g stroke="#b2a1ff"><rect x="893" y="90" width="36" height="36" rx="6"/><path d="m900 108 7 7 14-15"/></g>
+    </g>
+
+    <g fill="#ffffff" font-size="18" font-weight="700">
+      <text x="48" y="151">Accounting data</text>
+      <text x="349" y="151">AI mapping agent</text>
+      <text x="642" y="151">Match &amp; review</text>
+      <text x="890" y="151">Mapped categories</text>
+    </g>
+    <g fill="#9fb6c9" font-size="14">
+      <text x="48" y="171">Client imports</text>
+      <text x="349" y="171">Suggests mappings</text>
+      <text x="642" y="171">Automatic or human-led</text>
+      <text x="890" y="171">Ready for the workflow</text>
+    </g>
+    <text x="28" y="209" fill="#7698ac" font-size="12">Production workflow · SymmetRE</text>
+  </g>
+</svg>
