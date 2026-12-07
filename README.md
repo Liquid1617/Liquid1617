@@ -1,3 +1,5 @@
+<p align="center"><img src="./assets/hero.svg" alt="From problem to production — product engineering and production AI" width="100%"></p>
+
 <h1 align="center">Ilya Ignatov</h1>
 <p align="center"><strong>Senior Software Engineer · React / TypeScript · Full-stack & production AI</strong></p>
 <p align="center">
@@ -7,6 +9,8 @@
 </p>
 
 I build web products from problem discovery to production. With 6+ years of experience, I've worked across frontend architecture, full-stack features and AI workflows, including products serving millions of users. My current focus is turning LLM capabilities into useful, reliable product features.
+
+<p align="center"><img src="./assets/impact.svg" alt="Selected outcomes: 70%+ less mapping time; 35% faster page loads; platform serving 15M+ monthly users" width="100%"></p>
 
 ### Selected work
 
